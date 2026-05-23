@@ -1,0 +1,9 @@
+FROM apache/spark:3.5.1
+
+USER root
+
+# Install Python ML dependencies
+RUN pip install --upgrade pip && \
+    pip install numpy pandas scikit-learn
+
+USER spark
